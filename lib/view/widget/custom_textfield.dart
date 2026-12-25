@@ -6,18 +6,20 @@ class CustomTextField extends StatefulWidget {
   final IconData prefixIcon;
   final TextInputType keyboardType;
   final bool isPassword;
-  final TextEditingController controller;
+  final TextEditingController? controller;
   final String? Function(String?)? validator;
   final void Function(String)? onChanged;
+  final String? initialValue;
   const CustomTextField({
     super.key,
     required this.label,
     required this.prefixIcon,
     this.keyboardType = TextInputType.text,
     this.isPassword = false,
-    required this.controller,
+    this.controller,
     this.validator,
     this.onChanged,
+    this.initialValue,
   });
 
   @override
@@ -33,6 +35,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
 
     return TextFormField(
       controller: widget.controller,
+      initialValue: widget.initialValue,
       keyboardType: widget.keyboardType,
       obscureText: widget.isPassword && _obscureText,
       validator: widget.validator,
