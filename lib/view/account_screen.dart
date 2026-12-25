@@ -1,7 +1,9 @@
 import 'package:e_commerce_app_ui/controllers/auth_controller.dart';
 import 'package:e_commerce_app_ui/utils/app_textstyles.dart';
+import 'package:e_commerce_app_ui/view/edit_profile_screen.dart';
 import 'package:e_commerce_app_ui/view/my_order_screen.dart';
 import 'package:e_commerce_app_ui/view/settings_screen.dart';
+import 'package:e_commerce_app_ui/view/shipping_address_screen.dart';
 import 'package:e_commerce_app_ui/view/signin_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -77,7 +79,7 @@ class AccountScreen extends StatelessWidget {
           ),
           SizedBox(height: 16),
           OutlinedButton(
-            onPressed: () {},
+            onPressed: () => Get.to(() => EditProfileScreen()),
             style: OutlinedButton.styleFrom(
               padding: EdgeInsets.symmetric(horizontal: 32, vertical: 12),
               side: BorderSide(color: isDark ? Colors.white70 : Colors.black12),
@@ -151,7 +153,7 @@ class AccountScreen extends StatelessWidget {
                   } else if (item['title'] == 'My Orders') {
                     Get.to(() => MyOrderScreen());
                   } else if (item['title'] == 'Shipping Address') {
-
+                    Get.to(() => ShippingAddressScreen());
                   } else if (item['title'] == 'Help Center') {
 
                   }
