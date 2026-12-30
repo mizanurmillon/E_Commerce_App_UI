@@ -4,7 +4,10 @@ import 'package:e_commerce_app_ui/view/edit_profile_screen.dart';
 import 'package:e_commerce_app_ui/view/my_order_screen.dart';
 import 'package:e_commerce_app_ui/view/settings_screen.dart';
 import 'package:e_commerce_app_ui/view/shipping_address_screen.dart';
+<<<<<<< HEAD
 import 'package:e_commerce_app_ui/view/help_center_screen.dart';
+=======
+>>>>>>> 52e07813eb8451a3234c231da0bd2bc78eec6953
 import 'package:e_commerce_app_ui/view/signin_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
