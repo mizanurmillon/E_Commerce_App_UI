@@ -4,6 +4,7 @@ import 'package:e_commerce_app_ui/view/edit_profile_screen.dart';
 import 'package:e_commerce_app_ui/view/my_order_screen.dart';
 import 'package:e_commerce_app_ui/view/settings_screen.dart';
 import 'package:e_commerce_app_ui/view/shipping_address_screen.dart';
+import 'package:e_commerce_app_ui/view/help_center_screen.dart';
 import 'package:e_commerce_app_ui/view/signin_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -155,7 +156,7 @@ class AccountScreen extends StatelessWidget {
                   } else if (item['title'] == 'Shipping Address') {
                     Get.to(() => ShippingAddressScreen());
                   } else if (item['title'] == 'Help Center') {
-
+                    Get.to(() => HelpCenterScreen());
                   }
                 },
               ),
