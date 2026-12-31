@@ -1,5 +1,6 @@
 import 'package:e_commerce_app_ui/models/products.dart';
 import 'package:e_commerce_app_ui/utils/app_textstyles.dart';
+import 'package:e_commerce_app_ui/view/checkout_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -31,7 +32,7 @@ class CartScreen extends StatelessWidget {
           Expanded(
             child: ListView.builder(
               padding: EdgeInsets.all(16),
-              itemCount: products.length,
+              itemCount: 4,
               itemBuilder: (context, index) =>
                   _buildCartItem(context, products[index]),
             ),
@@ -290,9 +291,7 @@ class CartScreen extends StatelessWidget {
           SizedBox(
             width: double.infinity,
             child: ElevatedButton(
-              onPressed: () {
-                //add checkout logic here
-              },
+              onPressed: () => Get.to(() => CheckoutScreen()),
               style: ElevatedButton.styleFrom(
                 padding: EdgeInsets.symmetric(vertical: 16),
                 backgroundColor: Theme.of(context).primaryColor,
@@ -313,3 +312,5 @@ class CartScreen extends StatelessWidget {
     );
   }
 }
+
+
